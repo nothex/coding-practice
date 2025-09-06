@@ -1,0 +1,30 @@
+<html> 
+    <head>
+        <title>Sample Page</title>
+        <style>
+            button{
+                background-color: transparent;
+                padding: 20px;
+                border:1px solid navy;
+                font-size: 1.4rem;
+            }
+            button:hover{
+                background-color: navy;
+                color: white;
+                border: none;
+            }
+        </style>
+    </head>
+    <body>
+        <button>Click Me!</button>>   
+        <div class="container">
+            <script>
+                function onClickEvent(){
+                    const el= document.createElement('p');
+                    el.innerText ='Clicked the button!';
+                    document.querySelector('.container').appendChild(el);
+                }
+                document.querySelector('button').onclick=onClickEvent;
+            </script>
+    </body>
+</html>    
